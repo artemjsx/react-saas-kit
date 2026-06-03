@@ -1,0 +1,12 @@
+.root {
+  border-radius: var(--border-radius-4);
+  padding: var(--indent-8);
+
+  &.backgroundColorPrimary {
+    background-color: var(--surface-base-disabled);
+  }
+
+  &.backgroundColorSecondary {
+    background-color: var(--surface-base);
+  }
+}

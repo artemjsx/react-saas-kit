@@ -1,0 +1,28 @@
+.modal {
+  position: relative;
+  width: 100%;
+  max-height: 100dvh;
+  background-color: var(--surface-base);
+  border: 1px solid var(--border-base);
+  border-radius: var(--border-radius-8);
+  overflow: hidden;
+
+  &.size440 {
+    max-width: 440px;
+  }
+
+  &.size600 {
+    max-width: 600px;
+  }
+
+  &.size800 {
+    max-width: 800px;
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: var(--indent-8);
+  right: var(--indent-8);
+  z-index: var(--z-index-base);
+}

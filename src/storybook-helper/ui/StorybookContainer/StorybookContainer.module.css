@@ -1,0 +1,5 @@
+.container {
+  display: grid;
+  max-width: 100%;
+  color: var(--text-base);
+}

@@ -1,0 +1,22 @@
+.loader {
+  animation: spin 1s linear infinite;
+  color: var(--text-primary);
+
+  &.absolute {
+    position: absolute;
+    top: calc(50% - 24px);
+    left: calc(50% - 24px);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader {
+    animation: none;
+  }
+}

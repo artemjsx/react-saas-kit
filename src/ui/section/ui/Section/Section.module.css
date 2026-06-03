@@ -1,0 +1,80 @@
+.section {
+  margin: 0;
+  padding: 0;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 5%);
+
+  &.size0 {
+    padding: var(--indent-0);
+  }
+
+  &.size4 {
+    padding: var(--indent-4);
+  }
+
+  &.size8 {
+    padding: var(--indent-8);
+  }
+
+  &.size12 {
+    padding: var(--indent-12);
+  }
+
+  &.size16 {
+    padding: var(--indent-16);
+  }
+
+  &.size20 {
+    padding: var(--indent-20);
+  }
+
+  &.size24 {
+    padding: var(--indent-24);
+  }
+
+  &.borderRadius0 {
+    border-radius: var(--border-radius-0);
+  }
+
+  &.borderRadius4 {
+    border-radius: var(--border-radius-4);
+  }
+
+  &.borderRadius8 {
+    border-radius: var(--border-radius-8);
+  }
+
+  &.borderRadius12 {
+    border-radius: var(--border-radius-12);
+  }
+
+  &.borderRadius16 {
+    border-radius: var(--border-radius-16);
+  }
+
+  &.borderRadius20 {
+    border-radius: var(--border-radius-20);
+  }
+
+  &.borderRadius24 {
+    border-radius: var(--border-radius-24);
+  }
+
+  &.variantPrimary {
+    background-color: var(--surface-base);
+    border: 1px solid var(--border-base);
+  }
+
+  &.variantSecondary {
+    background-color: var(--surface-base);
+  }
+
+  &.variantError {
+    background-color: var(--surface-base);
+    border: 1px solid var(--border-base);
+  }
+
+  &.variantSuccess {
+    background-color: var(--surface-base);
+    border: 1px solid var(--border-base);
+  }
+}

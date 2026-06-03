@@ -1,0 +1,37 @@
+.pagination {
+  display: flex;
+  flex-direction: column;
+  gap: var(--indent-12);
+  align-items: flex-start;
+  justify-content: space-between;
+
+  @media (min-width: 768px) {
+    align-items: center;
+    flex-direction: row;
+  }
+}
+
+.buttonsWrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--indent-12);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  @media (min-width: 768px) {
+    order: 2;
+  }
+}
+
+.button {
+  min-width: 30px;
+}
+
+.count {
+  color: var(--text-secondary);
+
+  @media (min-width: 768px) {
+    order: 1;
+  }
+}

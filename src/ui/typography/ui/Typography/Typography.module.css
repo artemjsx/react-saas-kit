@@ -1,0 +1,91 @@
+.typography {
+  margin: 0;
+  padding: 0;
+  line-height: var(--line-height-1_4);
+
+  @mixin where {
+    &.size12 {
+      font-size: var(--font-size-12);
+    }
+
+    &.size14 {
+      font-size: var(--font-size-14);
+    }
+
+    &.size16 {
+      font-size: var(--font-size-16);
+    }
+
+    &.size18 {
+      font-size: var(--font-size-18);
+    }
+
+    &.size20 {
+      font-size: var(--font-size-20);
+    }
+
+    &.size24 {
+      font-size: var(--font-size-24);
+    }
+
+    &.size32 {
+      font-size: var(--font-size-32);
+    }
+
+    &.size48 {
+      font-size: var(--font-size-48);
+    }
+
+    &.weightThin {
+      font-weight: 300;
+    }
+
+    &.weightNormal {
+      font-weight: 400;
+    }
+
+    &.weightMedium {
+      font-weight: 600;
+    }
+
+    &.weightBold {
+      font-weight: 800;
+    }
+
+    &.alignLeft {
+      text-align: left;
+    }
+
+    &.alignCenter {
+      text-align: center;
+    }
+
+    &.alignRight {
+      text-align: right;
+    }
+
+    &.colorInherit {
+      color: inherit;
+    }
+
+    &.colorPrimary {
+      color: var(--text-base);
+    }
+
+    &.colorSecondary {
+      color: var(--text-secondary);
+    }
+
+    &.colorBrand {
+      color: var(--text-primary);
+    }
+
+    &.colorError {
+      color: var(--text-error);
+    }
+
+    &.colorSuccess {
+      color: var(--text-success);
+    }
+  }
+}

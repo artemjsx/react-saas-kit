@@ -1,0 +1,33 @@
+.chip {
+  border-radius: var(--border-radius-4);
+
+  &.size4 {
+    padding: var(--indent-4);
+  }
+
+  &.size8 {
+    padding: var(--indent-8);
+  }
+
+  &.size12 {
+    padding: var(--indent-12);
+  }
+
+  &.colorPrimary {
+    color: var(--text-inverse);
+    background-color: var(--surface-primary);
+  }
+
+  &.colorSecondary {
+    color: var(--text-base);
+    background-color: var(--surface-secondary);
+  }
+
+  &.variantContained {
+    border: none;
+  }
+
+  &.variantOutlined {
+    border: 1px solid var(--border-base);
+  }
+}

@@ -1,0 +1,7 @@
+.description {
+  color: var(--text-secondary);
+}
+
+.noWrap {
+  white-space: nowrap;
+}

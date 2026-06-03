@@ -1,0 +1,35 @@
+:root,
+[data-theme='light'] {
+  --surface-base: var(--color-white);
+  --surface-base-hovered: var(--color-alice-blue);
+  --surface-base-disabled: var(--color-anti-flash-white);
+  --surface-primary: var(--color-royal-blue);
+  --surface-primary-hovered: var(--color-cerulean-blue);
+  --surface-secondary: var(--color-dark-orange);
+  --surface-success: var(--color-forest-green);
+  --surface-warning: var(--color-dark-orange);
+  --surface-error: var(--color-fire-engine-red);
+
+  --text-base: var(--color-eerie-black);
+  --text-base-disabled: var(--color-cadet-gray);
+  --text-inverse: var(--color-white);
+  --text-primary: var(--surface-primary);
+  --text-primary-hovered: var(--surface-primary-hovered);
+  --text-secondary: var(--color-paynes-gray);
+  --text-success: var(--color-forest-green);
+  --text-warning: var(--color-dark-orange);
+  --text-error: var(--color-fire-engine-red);
+
+  --border-base: var(--color-platinum);
+  --border-base-focused: var(--surface-primary);
+  --border-base-disabled: var(--surface-base-disabled);
+  --border-primary: var(--surface-primary);
+  --border-primary-hovered: var(--surface-primary-hovered);
+  --border-secondary: var(--color-cadet-gray);
+  --border-success: var(--surface-success);
+  --border-warning: var(--surface-warning);
+  --border-error: var(--surface-error);
+
+  --link-primary: var(--text-primary);
+  --link-secondary: var(--text-secondary);
+}

@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Package artifacts
+*.tgz
+coverage/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Framework/build outputs
+.next/
+storybook-static/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.agent
+.npmrc
+publish.config.env
+publish.config.*.env
+!publish.config.example.env
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

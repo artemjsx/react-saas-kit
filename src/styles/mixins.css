@@ -1,0 +1,11 @@
+@define-mixin where {
+  :where(&) {
+    @mixin-content;
+  }
+}
+
+@define-mixin component {
+  @layer components {
+    @mixin-content;
+  }
+}

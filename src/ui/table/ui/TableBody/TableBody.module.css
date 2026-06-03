@@ -1,0 +1,5 @@
+.tableBody {
+  flex-grow: 1;
+  min-width: min-content;
+  position: relative;
+}

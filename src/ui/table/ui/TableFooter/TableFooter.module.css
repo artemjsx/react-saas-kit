@@ -1,0 +1,11 @@
+.footer {
+  position: sticky;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background-color: var(--surface-base);
+  min-width: max-content;
+  flex-shrink: 0;
+  border-top: 1px solid var(--border-base);
+}

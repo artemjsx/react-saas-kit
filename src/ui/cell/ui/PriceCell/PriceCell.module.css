@@ -1,0 +1,9 @@
+.cell {
+  &.negative {
+    color: var(--text-error);
+  }
+
+  &.zero {
+    color: var(--text-secondary);
+  }
+}

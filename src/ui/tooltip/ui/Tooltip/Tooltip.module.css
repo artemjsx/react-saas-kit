@@ -1,0 +1,16 @@
+.root {
+  display: inline-flex;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 1000;
+  width: 270px;
+  padding: var(--indent-4) var(--indent-8);
+  color: var(--text-base);
+  background-color: var(--surface-base);
+  border-radius: var(--border-radius-4);
+  pointer-events: none;
+  white-space: normal;
+  border: 1px solid var(--border-base);
+}

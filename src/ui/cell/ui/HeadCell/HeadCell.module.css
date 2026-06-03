@@ -1,0 +1,21 @@
+.cell {
+  white-space: pre-line;
+  background-color: inherit;
+}
+
+.button {
+  cursor: pointer;
+
+  &:hover,
+  &.active {
+    color: var(--text-primary);
+  }
+}
+
+.icon {
+  flex-shrink: 0;
+
+  &.asc {
+    transform: rotate(180deg);
+  }
+}

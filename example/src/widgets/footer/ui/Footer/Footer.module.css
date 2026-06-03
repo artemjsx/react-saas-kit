@@ -1,0 +1,6 @@
+.footer {
+  min-height: 56px;
+  padding: var(--indent-16) var(--indent-24);
+  background: var(--surface-base);
+  border-top: 1px solid var(--border-base);
+}
